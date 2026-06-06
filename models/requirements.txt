@@ -1,0 +1,4 @@
+fastapi==0.136.1
+numpy==2.4.4
+uvicorn
+tensorflow

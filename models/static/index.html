@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Job Prediction</title>
+</head>
+<body>
+
+  <h2>Job Prediction</h2>
+
+  <textarea id="text" rows="5" cols="60"
+    placeholder="Enter job description..."></textarea>
+  <br><br>
+
+  <input id="num" type="number" step="0.1" placeholder="Numeric feature">
+  <br><br>
+
+  <button onclick="predict()">Predict</button>
+
+  <h3>Result</h3>
+  <pre id="result"></pre>
+
+  <h3>Probabilities</h3>
+  <pre id="probs"></pre>
+
+  <script>
+    async function predict() {
+      const text = document.getElementById("text").value;
+      const num = parseFloat(document.getElementById("num").value);
+
+      const res = await fetch("/predict", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({ text, num })
+      });
+
+      const data = await res.json();
+
+      document.getElementById("result").innerText =
+        "Prediction: " + data.prediction + "\nConfidence: " + data.confidence;
+
+      document.getElementById("probs").innerText =
+        JSON.stringify(data.probabilities, null, 2);
+    }
+  </script>
+
+</body>
+</html>

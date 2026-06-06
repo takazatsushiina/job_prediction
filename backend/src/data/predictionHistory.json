@@ -1,0 +1,21 @@
+[
+  {
+    "id": "pred_1779106335975_5trf2j",
+    "input": {
+      "text": "I have experience in backend and CMS development, with a focus on building scalable and organized server-side applications. My most recent role involved developing and maintaining backend systems, designing RESTful APIs, managing databases, and structuring project architectures for web applications. Key responsibilities included authentication and authorization implementation, database integration, file upload handling, API optimization, and maintaining clean project documentation.\n\nI regularly used technologies such as Node.js, Express.js, MySQL/PostgreSQL, MongoDB, Redis, and cloud storage integrations. I also worked with Git for version control and followed modular project structures to improve maintainability and team collaboration.\n\nBackend and CMS developer with experience building scalable web applications and RESTful APIs using Node.js and Express.js. Skilled in database management with MySQL, PostgreSQL, and MongoDB, as well as authentication systems, file uploads, and cloud integrations. Familiar with Redis caching, Git version control, and modular backend architecture for maintainable and efficient development workflows.\n\nEducation includes a background in software and web development with continuous self-learning in backend engineering and system design. Strong technical skills in JavaScript, API development, database optimization, and server-side application architecture.\n\nKey achievements include successfully designing structured CMS backend systems, improving API performance and maintainability, and creating organized project documentation and development plans for scalable applications. Experienced in collaborating on development workflows and implementing clean coding practices for long-term project sustainability",
+      "num": 4
+    },
+    "result": {
+      "predicted_job": "software_engineer",
+      "confidence": 0.9488159418106079,
+      "probabilities": {
+        "admin": 1.2810625094061834e-7,
+        "data_analyst": 1.9079075741501583e-7,
+        "software_engineer": 0.9488159418106079,
+        "teacher": 3.102483390193811e-7,
+        "other": 0.05118348076939583
+      }
+    },
+    "createdAt": "2026-05-18T12:12:15.975Z"
+  }
+]

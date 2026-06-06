@@ -1,0 +1,366 @@
+[
+  {
+    "id": "batch_1779752007765_su8v8h",
+    "fileName": "data_analyst_cv_samples.xlsx",
+    "status": "completed",
+    "createdAt": "2026-05-25T23:33:27.765Z",
+    "expiresAt": "2026-05-26T00:33:27.765Z",
+    "totalRows": 5,
+    "processedRows": 5,
+    "results": [
+      {
+        "row": 1,
+        "input": {
+          "text": "Analyzed large-scale business datasets using SQL, Python, and Excel to identify trends, optimize reporting processes, and support strategic decision-making.\n\nDetail-oriented Data Analyst with experience in data cleaning, visualization, statistical analysis, and dashboard development using tools such as Python, SQL, Tableau, and Power BI.",
+          "num": 1
+        },
+        "experienceDesc": "Analyzed large-scale business datasets using SQL, Python, and Excel to identify trends, optimize reporting processes, and support strategic decision-making.",
+        "cvSummary": "Detail-oriented Data Analyst with experience in data cleaning, visualization, statistical analysis, and dashboard development using tools such as Python, SQL, Tableau, and Power BI.",
+        "predicted_job": "data_analyst",
+        "confidence": 0.9312025904655457,
+        "probabilities": {
+          "admin": 0.00007369538070634007,
+          "data_analyst": 0.9312025904655457,
+          "software_engineer": 0.00007376584107987583,
+          "teacher": 0.00009710993617773056,
+          "other": 0.06855280697345734
+        }
+      },
+      {
+        "row": 2,
+        "input": {
+          "text": "Built interactive dashboards and automated reporting systems to monitor KPIs and improve operational efficiency across departments.\n\nAnalytical professional skilled in transforming raw data into actionable insights through data visualization, reporting automation, and business intelligence solutions.",
+          "num": 2
+        },
+        "experienceDesc": "Built interactive dashboards and automated reporting systems to monitor KPIs and improve operational efficiency across departments.",
+        "cvSummary": "Analytical professional skilled in transforming raw data into actionable insights through data visualization, reporting automation, and business intelligence solutions.",
+        "predicted_job": "data_analyst",
+        "confidence": 0.9344921708106995,
+        "probabilities": {
+          "admin": 0.000016488063920405693,
+          "data_analyst": 0.9344921708106995,
+          "software_engineer": 0.00001800342033675406,
+          "teacher": 0.000019374310795683414,
+          "other": 0.06545397639274597
+        }
+      },
+      {
+        "row": 3,
+        "input": {
+          "text": "Performed exploratory data analysis and data preprocessing to support predictive modeling and business forecasting initiatives.\n\nData Analyst with strong problem-solving abilities and experience in statistical analysis, data wrangling, and generating data-driven recommendations for stakeholders.",
+          "num": 3
+        },
+        "experienceDesc": "Performed exploratory data analysis and data preprocessing to support predictive modeling and business forecasting initiatives.",
+        "cvSummary": "Data Analyst with strong problem-solving abilities and experience in statistical analysis, data wrangling, and generating data-driven recommendations for stakeholders.",
+        "predicted_job": "data_analyst",
+        "confidence": 0.9448149800300598,
+        "probabilities": {
+          "admin": 9.474532269848623e-9,
+          "data_analyst": 0.9448149800300598,
+          "software_engineer": 6.5707319585328605e-9,
+          "teacher": 3.261558845224499e-8,
+          "other": 0.05518496036529541
+        }
+      },
+      {
+        "row": 4,
+        "input": {
+          "text": "Collaborated with cross-functional teams to gather business requirements, validate datasets, and present analytical findings to management.\n\nResults-driven Data Analyst experienced in SQL querying, data storytelling, and creating meaningful reports to enhance business performance.",
+          "num": 4
+        },
+        "experienceDesc": "Collaborated with cross-functional teams to gather business requirements, validate datasets, and present analytical findings to management.",
+        "cvSummary": "Results-driven Data Analyst experienced in SQL querying, data storytelling, and creating meaningful reports to enhance business performance.",
+        "predicted_job": "data_analyst",
+        "confidence": 0.9324151277542114,
+        "probabilities": {
+          "admin": 0.00005063181015430018,
+          "data_analyst": 0.9324151277542114,
+          "software_engineer": 0.00005569371933233924,
+          "teacher": 0.00007623101555509493,
+          "other": 0.06740228831768036
+        }
+      },
+      {
+        "row": 5,
+        "input": {
+          "text": "Developed ETL workflows and maintained data integrity across multiple databases for accurate and reliable reporting.\n\nDedicated Data Analyst with expertise in database management, data visualization, and delivering insights that support informed business decisions.",
+          "num": 5
+        },
+        "experienceDesc": "Developed ETL workflows and maintained data integrity across multiple databases for accurate and reliable reporting.",
+        "cvSummary": "Dedicated Data Analyst with expertise in database management, data visualization, and delivering insights that support informed business decisions.",
+        "predicted_job": "data_analyst",
+        "confidence": 0.9330208897590637,
+        "probabilities": {
+          "admin": 0.000002123009608112625,
+          "data_analyst": 0.9330208897590637,
+          "software_engineer": 0.0000018469055476089125,
+          "teacher": 0.000004996203188056825,
+          "other": 0.06697011739015579
+        }
+      }
+    ]
+  },
+  {
+    "id": "batch_1779750305040_8hdxix",
+    "fileName": "data_analyst_cv_samples.xlsx",
+    "status": "completed",
+    "createdAt": "2026-05-25T23:05:05.040Z",
+    "expiresAt": "2026-05-26T00:05:05.040Z",
+    "totalRows": 5,
+    "processedRows": 5,
+    "results": [
+      {
+        "row": 1,
+        "input": {
+          "text": "Analyzed large-scale business datasets using SQL, Python, and Excel to identify trends, optimize reporting processes, and support strategic decision-making.\n\nDetail-oriented Data Analyst with experience in data cleaning, visualization, statistical analysis, and dashboard development using tools such as Python, SQL, Tableau, and Power BI.",
+          "num": 1
+        },
+        "experienceDesc": "Analyzed large-scale business datasets using SQL, Python, and Excel to identify trends, optimize reporting processes, and support strategic decision-making.",
+        "cvSummary": "Detail-oriented Data Analyst with experience in data cleaning, visualization, statistical analysis, and dashboard development using tools such as Python, SQL, Tableau, and Power BI.",
+        "predicted_job": "data_analyst",
+        "confidence": 0.9312025904655457,
+        "probabilities": {
+          "admin": 0.00007369538070634007,
+          "data_analyst": 0.9312025904655457,
+          "software_engineer": 0.00007376584107987583,
+          "teacher": 0.00009710993617773056,
+          "other": 0.06855280697345734
+        }
+      },
+      {
+        "row": 2,
+        "input": {
+          "text": "Built interactive dashboards and automated reporting systems to monitor KPIs and improve operational efficiency across departments.\n\nAnalytical professional skilled in transforming raw data into actionable insights through data visualization, reporting automation, and business intelligence solutions.",
+          "num": 2
+        },
+        "experienceDesc": "Built interactive dashboards and automated reporting systems to monitor KPIs and improve operational efficiency across departments.",
+        "cvSummary": "Analytical professional skilled in transforming raw data into actionable insights through data visualization, reporting automation, and business intelligence solutions.",
+        "predicted_job": "data_analyst",
+        "confidence": 0.9344921708106995,
+        "probabilities": {
+          "admin": 0.000016488063920405693,
+          "data_analyst": 0.9344921708106995,
+          "software_engineer": 0.00001800342033675406,
+          "teacher": 0.000019374310795683414,
+          "other": 0.06545397639274597
+        }
+      },
+      {
+        "row": 3,
+        "input": {
+          "text": "Performed exploratory data analysis and data preprocessing to support predictive modeling and business forecasting initiatives.\n\nData Analyst with strong problem-solving abilities and experience in statistical analysis, data wrangling, and generating data-driven recommendations for stakeholders.",
+          "num": 3
+        },
+        "experienceDesc": "Performed exploratory data analysis and data preprocessing to support predictive modeling and business forecasting initiatives.",
+        "cvSummary": "Data Analyst with strong problem-solving abilities and experience in statistical analysis, data wrangling, and generating data-driven recommendations for stakeholders.",
+        "predicted_job": "data_analyst",
+        "confidence": 0.9448149800300598,
+        "probabilities": {
+          "admin": 9.474532269848623e-9,
+          "data_analyst": 0.9448149800300598,
+          "software_engineer": 6.5707319585328605e-9,
+          "teacher": 3.261558845224499e-8,
+          "other": 0.05518496036529541
+        }
+      },
+      {
+        "row": 4,
+        "input": {
+          "text": "Collaborated with cross-functional teams to gather business requirements, validate datasets, and present analytical findings to management.\n\nResults-driven Data Analyst experienced in SQL querying, data storytelling, and creating meaningful reports to enhance business performance.",
+          "num": 4
+        },
+        "experienceDesc": "Collaborated with cross-functional teams to gather business requirements, validate datasets, and present analytical findings to management.",
+        "cvSummary": "Results-driven Data Analyst experienced in SQL querying, data storytelling, and creating meaningful reports to enhance business performance.",
+        "predicted_job": "data_analyst",
+        "confidence": 0.9324151277542114,
+        "probabilities": {
+          "admin": 0.00005063181015430018,
+          "data_analyst": 0.9324151277542114,
+          "software_engineer": 0.00005569371933233924,
+          "teacher": 0.00007623101555509493,
+          "other": 0.06740228831768036
+        }
+      },
+      {
+        "row": 5,
+        "input": {
+          "text": "Developed ETL workflows and maintained data integrity across multiple databases for accurate and reliable reporting.\n\nDedicated Data Analyst with expertise in database management, data visualization, and delivering insights that support informed business decisions.",
+          "num": 5
+        },
+        "experienceDesc": "Developed ETL workflows and maintained data integrity across multiple databases for accurate and reliable reporting.",
+        "cvSummary": "Dedicated Data Analyst with expertise in database management, data visualization, and delivering insights that support informed business decisions.",
+        "predicted_job": "data_analyst",
+        "confidence": 0.9330208897590637,
+        "probabilities": {
+          "admin": 0.000002123009608112625,
+          "data_analyst": 0.9330208897590637,
+          "software_engineer": 0.0000018469055476089125,
+          "teacher": 0.000004996203188056825,
+          "other": 0.06697011739015579
+        }
+      }
+    ]
+  },
+  {
+    "id": "batch_1779750211130_y6welt",
+    "fileName": "software_engineer_cv.csv",
+    "status": "completed",
+    "createdAt": "2026-05-25T23:03:31.130Z",
+    "expiresAt": "2026-05-26T00:03:31.130Z",
+    "totalRows": 5,
+    "processedRows": 5,
+    "results": [
+      {
+        "row": 1,
+        "input": {
+          "text": "Developed RESTful APIs using Node.js and Express.js for an inventory management system.\n\nSoftware Engineer with experience in backend development, API integration, and database management.",
+          "num": 1
+        },
+        "experienceDesc": "Developed RESTful APIs using Node.js and Express.js for an inventory management system.",
+        "cvSummary": "Software Engineer with experience in backend development, API integration, and database management.",
+        "predicted_job": "software_engineer",
+        "confidence": 0.9392113089561462,
+        "probabilities": {
+          "admin": 0.0019191078608855605,
+          "data_analyst": 0.003741181455552578,
+          "software_engineer": 0.9392113089561462,
+          "teacher": 0.002032221294939518,
+          "other": 0.05309629067778587
+        }
+      },
+      {
+        "row": 2,
+        "input": {
+          "text": "Built responsive frontend applications using React.js and Tailwind CSS.\n\nExperienced in modern frontend technologies and responsive web design.",
+          "num": 2
+        },
+        "experienceDesc": "Built responsive frontend applications using React.js and Tailwind CSS.",
+        "cvSummary": "Experienced in modern frontend technologies and responsive web design.",
+        "predicted_job": "software_engineer",
+        "confidence": 0.4152277112007141,
+        "probabilities": {
+          "admin": 0.15384824573993683,
+          "data_analyst": 0.23588456213474274,
+          "software_engineer": 0.4152277112007141,
+          "teacher": 0.15608717501163483,
+          "other": 0.03895222395658493
+        }
+      },
+      {
+        "row": 3,
+        "input": {
+          "text": "Implemented authentication and authorization using JWT and OAuth2.\n\nSkilled in secure authentication systems and web security practices.",
+          "num": 3
+        },
+        "experienceDesc": "Implemented authentication and authorization using JWT and OAuth2.",
+        "cvSummary": "Skilled in secure authentication systems and web security practices.",
+        "predicted_job": "software_engineer",
+        "confidence": 0.5227887630462646,
+        "probabilities": {
+          "admin": 0.1311577409505844,
+          "data_analyst": 0.19417160749435425,
+          "software_engineer": 0.5227887630462646,
+          "teacher": 0.11027439683675766,
+          "other": 0.04160739853978157
+        }
+      },
+      {
+        "row": 4,
+        "input": {
+          "text": "Designed and optimized PostgreSQL database schemas for scalable applications.\n\nStrong understanding of relational databases and query optimization.",
+          "num": 4
+        },
+        "experienceDesc": "Designed and optimized PostgreSQL database schemas for scalable applications.",
+        "cvSummary": "Strong understanding of relational databases and query optimization.",
+        "predicted_job": "software_engineer",
+        "confidence": 0.4251365065574646,
+        "probabilities": {
+          "admin": 0.14937035739421844,
+          "data_analyst": 0.237075075507164,
+          "software_engineer": 0.4251365065574646,
+          "teacher": 0.1494254171848297,
+          "other": 0.03899259865283966
+        }
+      },
+      {
+        "row": 5,
+        "input": {
+          "text": "Collaborated with cross-functional teams using Agile and Scrum methodologies.\n\nAble to work effectively in collaborative and fast-paced development environments.",
+          "num": 5
+        },
+        "experienceDesc": "Collaborated with cross-functional teams using Agile and Scrum methodologies.",
+        "cvSummary": "Able to work effectively in collaborative and fast-paced development environments.",
+        "predicted_job": "software_engineer",
+        "confidence": 0.49491679668426514,
+        "probabilities": {
+          "admin": 0.13338793814182281,
+          "data_analyst": 0.21772220730781555,
+          "software_engineer": 0.49491679668426514,
+          "teacher": 0.11220106482505798,
+          "other": 0.0417720228433609
+        }
+      }
+    ]
+  },
+  {
+    "id": "batch_1779749981508_efh5ln",
+    "fileName": "software_engineer_cv.csv",
+    "status": "completed",
+    "createdAt": "2026-05-25T22:59:41.508Z",
+    "expiresAt": "2026-05-25T23:59:41.508Z",
+    "totalRows": 5,
+    "processedRows": 5,
+    "results": [
+      {
+        "row": 1,
+        "input": {
+          "text": "Developed RESTful APIs using Node.js and Express.js for an inventory management system.\n\nSoftware Engineer with experience in backend development, API integration, and database management.",
+          "num": 1
+        },
+        "experienceDesc": "Developed RESTful APIs using Node.js and Express.js for an inventory management system.",
+        "cvSummary": "Software Engineer with experience in backend development, API integration, and database management.",
+        "error": "Tidak dapat menghubungi model AI server di http://localhost:8000. Pastikan FastAPI server sudah berjalan dengan: uvicorn api.main:app --reload --port 8000"
+      },
+      {
+        "row": 2,
+        "input": {
+          "text": "Built responsive frontend applications using React.js and Tailwind CSS.\n\nExperienced in modern frontend technologies and responsive web design.",
+          "num": 2
+        },
+        "experienceDesc": "Built responsive frontend applications using React.js and Tailwind CSS.",
+        "cvSummary": "Experienced in modern frontend technologies and responsive web design.",
+        "error": "Tidak dapat menghubungi model AI server di http://localhost:8000. Pastikan FastAPI server sudah berjalan dengan: uvicorn api.main:app --reload --port 8000"
+      },
+      {
+        "row": 3,
+        "input": {
+          "text": "Implemented authentication and authorization using JWT and OAuth2.\n\nSkilled in secure authentication systems and web security practices.",
+          "num": 3
+        },
+        "experienceDesc": "Implemented authentication and authorization using JWT and OAuth2.",
+        "cvSummary": "Skilled in secure authentication systems and web security practices.",
+        "error": "Tidak dapat menghubungi model AI server di http://localhost:8000. Pastikan FastAPI server sudah berjalan dengan: uvicorn api.main:app --reload --port 8000"
+      },
+      {
+        "row": 4,
+        "input": {
+          "text": "Designed and optimized PostgreSQL database schemas for scalable applications.\n\nStrong understanding of relational databases and query optimization.",
+          "num": 4
+        },
+        "experienceDesc": "Designed and optimized PostgreSQL database schemas for scalable applications.",
+        "cvSummary": "Strong understanding of relational databases and query optimization.",
+        "error": "Tidak dapat menghubungi model AI server di http://localhost:8000. Pastikan FastAPI server sudah berjalan dengan: uvicorn api.main:app --reload --port 8000"
+      },
+      {
+        "row": 5,
+        "input": {
+          "text": "Collaborated with cross-functional teams using Agile and Scrum methodologies.\n\nAble to work effectively in collaborative and fast-paced development environments.",
+          "num": 5
+        },
+        "experienceDesc": "Collaborated with cross-functional teams using Agile and Scrum methodologies.",
+        "cvSummary": "Able to work effectively in collaborative and fast-paced development environments.",
+        "error": "Tidak dapat menghubungi model AI server di http://localhost:8000. Pastikan FastAPI server sudah berjalan dengan: uvicorn api.main:app --reload --port 8000"
+      }
+    ]
+  }
+]

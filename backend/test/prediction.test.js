@@ -1,21 +1,19 @@
 import http from "http";
 
+// Test data sesuai format model (text + num)
 const data = JSON.stringify({
-    age: 27,
-    years_experience: 8,
-    education_level: "master",
-    major: "arts",
-    skill_score: 64.3
+    text: "Experienced in Python, SQL, and machine learning. Responsible for analyzing large datasets and building predictive models.",
+    num: 5
 });
 
 const options = {
     hostname: "localhost",
     port: 5000,
-    path: "/api/predict",
+    path: "/api/predictions",
     method: "POST",
     headers: {
         "Content-Type": "application/json",
-        "Content-Length": data.length
+        "Content-Length": Buffer.byteLength(data)
     }
 };
 
